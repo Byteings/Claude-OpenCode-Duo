@@ -1,0 +1,11 @@
+# claude-opencode-duo skill
+
+A dual-agent setup for enhanced coding assistance with Claude and OpenCode.
+
+## Setup
+
+Run the setup script to configure the environment.
+
+## Usage
+
+This skill enables coordinated work between Claude and OpenCode agents.

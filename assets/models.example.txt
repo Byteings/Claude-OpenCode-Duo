@@ -1,0 +1,6 @@
+# One provider/model per line, in priority order. The loop uses the first model that is
+# not cooling down, and switches to the next when one runs out of free messages.
+# List valid ids with:  opencode models
+omniroute/free-stack
+# openrouter/<a-free-model>:free
+# opencode/<a-free-model>
